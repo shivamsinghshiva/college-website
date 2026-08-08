@@ -1,0 +1,178 @@
+{% extends 'AdminZone/AdminMaster.html' %}
+
+{% block content %}
+
+<div class="container-fluid">
+
+    <!-- Dashboard Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h3 class="mb-1">Dashboard</h3>
+            <p class="text-muted mb-0">
+                Welcome to Admin Panel
+            </p>
+        </div>
+    </div>
+
+
+    <!-- Statistics Cards -->
+    <div class="row">
+
+        <!-- Contact -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <div>
+                            <p class="text-muted mb-2">
+                                Contact Messages
+                            </p>
+
+                            <h2 class="fw-bold mb-0">
+                                {{ contact_count }}
+                            </h2>
+                        </div>
+
+                        <div class="bg-danger text-white rounded-circle p-3">
+                            <span class="glyphicon glyphicon-envelope"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Faculty -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <div>
+                            <p class="text-muted mb-2">
+                                Faculty
+                            </p>
+
+                            <h2 class="fw-bold mb-0">
+                                {{ faculty_count }}
+                            </h2>
+                        </div>
+
+                        <div class="bg-primary text-white rounded-circle p-3">
+                            <span class="glyphicon glyphicon-user"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Registrations -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <div>
+                            <p class="text-muted mb-2">
+                                Registrations
+                            </p>
+
+                            <h2 class="fw-bold mb-0">
+                                {{ registration_count }}
+                            </h2>
+                        </div>
+
+                        <div class="bg-success text-white rounded-circle p-3">
+                            <span class="glyphicon glyphicon-list-alt"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Admin -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <div>
+                            <p class="text-muted mb-2">
+                                Admin Accounts
+                            </p>
+
+                            <h2 class="fw-bold mb-0">
+                                {{ admin_count }}
+                            </h2>
+                        </div>
+
+                        <div class="bg-warning text-white rounded-circle p-3">
+                            <span class="glyphicon glyphicon-lock"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- Quick Actions -->
+    <div class="card border-0 shadow-sm mt-2">
+
+        <div class="card-body">
+
+            <h4 class="mb-4">
+                Quick Actions
+            </h4>
+
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <a href="/AddFaculty/"
+                       class="btn btn-primary btn-block py-3">
+                        <span class="glyphicon glyphicon-user"></span>
+                        &nbsp; Add Faculty
+                    </a>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <a href="/AddRegistration/"
+                       class="btn btn-success btn-block py-3">
+                        <span class="glyphicon glyphicon-plus"></span>
+                        &nbsp; Add Registration
+                    </a>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <a href="/ContactMgmt/"
+                       class="btn btn-danger btn-block py-3">
+                        <span class="glyphicon glyphicon-envelope"></span>
+                        &nbsp; View Messages
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

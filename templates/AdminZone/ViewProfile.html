@@ -1,0 +1,31 @@
+{% extends 'AdminZone/AdminMaster.html' %}
+
+{% block content %}
+
+<h3 class="mb-4">View Profile</h3>
+
+<div class="card shadow-sm" style="max-width: 600px;">
+
+    <div class="card-body">
+
+        <h4 class="mb-4">Admin Profile</h4>
+
+        <div class="mb-3">
+            <strong>Email:</strong>
+            <span>{{ data.email }}</span>
+        </div>
+
+        <div class="mb-3">
+            <strong>Password:</strong>
+            <span>••••••••</span>
+        </div>
+
+        <a href="/ChangePassword/" class="btn btn-primary">
+            Change Password
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

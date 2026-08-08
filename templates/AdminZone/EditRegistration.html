@@ -1,0 +1,86 @@
+{% extends 'AdminZone/AdminMaster.html' %}
+
+{% block content %}
+
+<h3 class="mb-4">Edit Registration</h3>
+
+<form method="POST" action="/EditRegistration/{{ data.id }}/">
+
+    {% csrf_token %}
+
+    <div class="mb-3">
+        <label class="form-label">Student Name</label>
+        <input
+            type="text"
+            name="name"
+            class="form-control"
+            value="{{ data.name }}"
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Father Name</label>
+        <input
+            type="text"
+            name="father_name"
+            class="form-control"
+            value="{{ data.father_name }}"
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Mobile</label>
+        <input
+            type="text"
+            name="mobile"
+            class="form-control"
+            value="{{ data.mobile }}"
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input
+            type="email"
+            name="email"
+            class="form-control"
+            value="{{ data.email }}"
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Course</label>
+        <input
+            type="text"
+            name="course"
+            class="form-control"
+            value="{{ data.course }}"
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Address</label>
+        <textarea
+            name="address"
+            class="form-control"
+            rows="4"
+            required
+        >{{ data.address }}</textarea>
+    </div>
+
+    <button type="submit" class="btn btn-success">
+        Update Registration
+    </button>
+
+    <a href="/RegistrationMgmt/" class="btn btn-secondary">
+        Back
+    </a>
+
+</form>
+
+{% endblock %}

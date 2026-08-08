@@ -1,0 +1,142 @@
+{% extends "master.html" %}
+
+{% block content %}
+
+<div class="login-container">
+
+    <div class="login-box">
+
+        <h2>Admin Login</h2>
+        <p class="login-subtitle">Login to access Admin Panel</p>
+
+        <form method="post" action="/LoginData/">
+
+            {% csrf_token %}
+
+            <div class="input-group">
+                <label>Email</label>
+                <input
+                    type="email"
+                    name="admin"
+                    placeholder="Enter Email"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter your Password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="login-btn">
+                Login
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<style>
+
+.login-container {
+    width: 100%;
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 30px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 15px;
+}
+
+.input-group input:focus {
+    border-color: #f44336;
+}
+
+.login-btn {
+    display: block;
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 5px;
+    background: #f44336;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+
+    .login-container {
+        min-height: 65vh;
+        padding: 25px 15px;
+    }
+
+    .login-box {
+        padding: 25px 20px;
+    }
+
+    .login-box h2 {
+        font-size: 25px;
+    }
+
+}
+
+</style>
+
+{% endblock %}

@@ -1,0 +1,76 @@
+{% extends 'AdminZone/AdminMaster.html' %}
+
+{% block content %}
+
+<h3 class="mb-4">Add Faculty</h3>
+
+<form method="POST" action="/AddFaculty/">
+
+    {% csrf_token %}
+
+    <div class="mb-3">
+        <label class="form-label">Faculty Name</label>
+        <input
+            type="text"
+            name="name"
+            class="form-control"
+            placeholder="Enter faculty name"
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Designation</label>
+        <input
+            type="text"
+            name="designation"
+            class="form-control"
+            placeholder="Enter designation"
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Department</label>
+        <input
+            type="text"
+            name="department"
+            class="form-control"
+            placeholder="Enter department"
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input
+            type="email"
+            name="email"
+            class="form-control"
+            placeholder="Enter email"
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Mobile</label>
+        <input
+            type="text"
+            name="mobile"
+            class="form-control"
+            placeholder="Enter mobile number"
+            required
+        >
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+        Add Faculty
+    </button>
+
+    <a href="/FacultyMgmt/" class="btn btn-secondary">
+        Back
+    </a>
+
+</form>
+
+{% endblock %}

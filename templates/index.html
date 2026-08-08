@@ -1,0 +1,230 @@
+{% load static %}
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TGBG Academy</title>
+<link rel="stylesheet" href= "{% static 'css/style.css' %}">
+<link href=https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="{% static "images/l1.png" %}"></a>
+             <h1>TGBG ACADEMY</h1>
+            <div class="nav-links" id="navLinks">  
+                <i class="fa fa-close" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="/">HOME</a></li>
+                    <li><a href="/course/">COURSES</a></li>
+                    <li><a href="/faculty/">OUR FACULTY</a></li>
+                    <li><a href="/contact/">CONTACT US</a></li>
+                    <li><a href="/about/">ABOUT</a></li>
+                    <li><a href="/form/">ONLINE FORM</a></li>
+                    <li><a href="/login/">LOGIN</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <div class="text-box">
+            <h1>World's Biggest Academy</h1>
+            <p>A symbol of academic excellence and global impact, 
+            the world’s biggest university<br> stands as a beacon of knowledge,
+             innovation, and opportunity for learners everywhere</p>
+            <a href="#" class="hero-btn">Visit Us to Know More</a>
+        </div>
+    </section>
+    
+<!---------- course ----------->
+    
+    <section class="course">
+        <h1>Courses We Offer</h1>
+        <p>We are pleased to offer a comprehensive course designed to
+         enhance your skills and knowledge in this field.</p>
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>The intermediate course has been a valuable stepping stone
+                 in my academic journey. It has provided me with a strong 
+                 foundation in key subjects and helped me develop critical
+                  thinking and problem-solving skills. The guidance of dedicated 
+                  teachers and a well-structured curriculum made learning both
+                   enjoyable and meaningful.</p>
+            </div>
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>The degree course has been a transformative phase in my life, offering
+                 in-depth knowledge and practical skills in my chosen field. It has helped
+                  me grow both academically and personally, thanks to the support of experienced 
+                  faculty and a well-rounded curriculum. This journey has truly prepared me for
+                   future career opportunities and lifelong learning.</p>
+            </div>
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>The postgraduate course has been an enriching experience that deepened my 
+                understanding and expertise in my field of study. It provided advanced knowledge, 
+                research opportunities, and the confidence to face real-world challenges. With the
+                 support of skilled faculty and a focused academic environment, this course has been
+                  a crucial step toward my professional and personal growth.</p>
+            </div>
+        </div>
+    </section>
+    
+<!---------- campus ---------->
+    
+    <section class="campus">
+        <h1>Our Global campus</h1>
+        <p>Welcome to our global campus, where world-class 
+        education meets diverse cultures and international opportunities.</p>
+            <div class="row">
+                <div class="campus-col">
+                    <img src={% static "images/c1.jpg" %}>
+                    <div class="layer">
+                        <h3>LUCKNOW</h3>
+                    </div>
+                </div>
+                <div class="campus-col">
+                    <img src={% static "images/c2.jpg" %}>
+                    <div class="layer">
+                        <h3>GORAKHPUR</h3>
+                    </div>
+                </div>
+                <div class="campus-col">
+                    <img src={% static "images/c3.jpg" %}>
+                    <div class="layer">
+                        <h3>MUMBAI</h3>
+                    </div>
+                </div>
+                
+            </div>
+    </section>
+    
+<!---------- Facilities ---------->
+    
+    <section class="facility">
+        <h1>Our Facilities</h1>
+        <p>Our college offers world-class facilities to support academic excellence, innovation, and all-round development.</p>
+            <div class="row">
+                <div class="facility-col">
+                    <img src={% static "images/library.png" %}>
+                    <h3>World Class Library</h3>
+                    <p>A gateway to knowledge, our library offers a quiet space for learning,
+                 research, and discovery.</p>
+                </div>
+                <div class="facility-col">
+                    <img src={% static "images/basketball.png" %}>
+                    <h3>Largest Play Ground</h3>
+                    <p>Our playground is a vibrant space for sports,
+                 teamwork, and all-round physical development.</p>
+                </div>
+                <div class="facility-col">
+                    <img src={% static "images/cafeteria.png" %}>
+                    <h3>Tasty and Healthy Food</h3>
+                    <p>Our canteen serves fresh, delicious meals in a
+                 friendly and relaxing environment</p>
+                </div>
+            </div>
+    </section>
+    
+    
+<!---------- testimonials ---------->
+    
+    <section class="testimonials">
+        <h1>What Our Student Says</h1>
+        <p>A great place to learn, grow, and build a bright future with excellent faculty 
+        and supportive campus life.</p>
+            <div class="row">
+                <div class="testimonial-col">
+                    <img src={% static "images/Christine Berkley.png" %}>
+                    <div> 
+                        <p>I truly appreciate the college for providing a nurturing environment
+                     that encourages learning, growth, and innovation. The dedicated faculty,
+                      excellent infrastructure, and supportive atmosphere have played a vital 
+                      role in shaping students both academically and personally.
+                       This institution not only imparts knowledge but also instills values and 
+                       confidence that prepare us for the challenges of the future.</p>
+                        <h3>Aditya Mishra</h3>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-o"></i>
+                    </div>
+                </div>
+                <div class="testimonial-col">
+                    <img src={% static "images/david byer.png" %}>
+                    <div>
+                        <p>The college stands as a beacon of excellence, fostering academic 
+                    brilliance and personal development. With its experienced faculty,
+                     diverse learning opportunities, and vibrant campus life, it creates
+                      an inspiring space for students to explore their potential. 
+                      It’s a place where dreams are nurtured, talents are celebrated,
+                       and future leaders are shaped.</p>
+                        <h3>Ayush Srivastav</h3>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half-o"></i>
+                    </div>
+                </div>
+                
+            </div>
+    </section>
+    
+<!------ Call To Action ------>
+
+<section class="cta">
+    
+       <h1>Enroll For Our Various Online Courses<br>Anywhere From The World</h1>
+        <a href="#" class="hero-btn">CONTACT US</a>
+    
+</section>    
+ 
+<!-------- footer ---------->
+
+<section class="footer">
+        <h4>About Us</h4>
+         <p>Our college is a center of excellence committed to providing quality education, fostering innovation,
+         and nurturing future leaders. With a strong foundation in academic integrity and a student-centered
+          approach, we offer a wide range of programs designed to equip students with knowledge, skills, and 
+          values. Our experienced faculty, modern infrastructure, and vibrant campus life create an ideal 
+          environment for learning and personal growth. We strive to empower students to achieve their goals
+           and contribute meaningfully to society.<br>
+        Our college is dedicated to delivering academic excellence with a strong emphasis on innovation,
+         research, and holistic development. We offer a wide range of undergraduate and postgraduate programs
+          designed to meet global standards and industry demands. Guided by experienced faculty and supported
+           by modern facilities, our students thrive in an atmosphere that encourages curiosity, creativity,
+            and critical thinking. We are committed to shaping responsible individuals who are ready to lead
+             and serve in a rapidly changing world.<br>
+            At our college, students are at the heart of everything we do. We believe in creating a welcoming 
+            and inspiring space where young minds can explore their potential. From quality teaching and hands-on 
+            learning to extracurricular activities and campus life, every aspect is designed to support both personal 
+            and professional growth. With dedicated staff and a vibrant community, we prepare students not just for exams, 
+            but for life beyond the classroom.</p>
+        <div class="icons">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+            
+        </div>
+        <a href="#" class="footer-link"><p>Made  <i class="fa fa-heart-o"></i> by Shivam Singh</p></a>
+</section>    
+  
+  
+<!----JavaScript for toggle menu---->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+        navLinks.style.right = "0";
+    }
+
+    function hideMenu() {
+        navLinks.style.right = "-200px";
+    }
+</script> 
+    
+</body>
+</html>
