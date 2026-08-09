@@ -2,7 +2,7 @@ from django.conf import settings
 from django.core.mail import send_mail
 from django.http import HttpResponse
 from django.shortcuts import render
-from .models import ContactModel, LoginModel
+from .models import ContactModel, LoginModel, RegistrationModel
 
 
 # Public Website
@@ -123,3 +123,76 @@ def LoginData(request):
             "window.location.href='/login/';"
             "</script>"
         )
+
+# Comment Form
+
+def PostComment(request):
+
+    if request.method != "POST":
+        return HttpResponse(
+            "<script>"
+            "window.location.href='/about/';"
+            "</script>"
+        )
+
+    try:
+        name = request.POST.get("name")
+        email = request.POST.get("email")
+        comment = request.POST.get("comment")
+
+        data = CommentModel(
+            name=name,
+            email=email,
+            comment=comment
+        )
+
+        data.save()
+
+        return HttpResponse(
+            "<script>"
+            "alert('Comment posted successfully!');"
+            "window.location.href='/about/';"
+            "</script>"
+        )
+
+    except Exception as e:
+        print("Comment Error:", e)
+
+        return HttpResponse(
+            "<script>"
+            "alert('Unable to post comment. Please try again.');"
+            "window.location.href='/about/';"
+            "</script>"
+        )
+def SubmitRegistration(request):
+
+    if request.method == "POST":
+
+        name = request.POST["name"]
+        father_name = request.POST["father_name"]
+        mobile = request.POST["mobile"]
+        email = request.POST["email"]
+        course = request.POST["course"]
+        address = request.POST["address"]
+
+        RegistrationModel.objects.create(
+            name=name,
+            father_name=father_name,
+            mobile=mobile,
+            email=email,
+            course=course,
+            address=address
+        )
+
+        return HttpResponse(
+            "<script>"
+            "alert('Application submitted successfully');"
+            "window.location.href='/form/';"
+            "</script>"
+        )
+
+    return HttpResponse(
+        "<script>"
+        "window.location.href='/form/';"
+        "</script>"
+    )

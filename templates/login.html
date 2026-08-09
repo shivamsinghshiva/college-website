@@ -1,5 +1,35 @@
-{% extends "master.html" %}
+{% load static %}
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TGBG Academy</title>
+<link rel="stylesheet" href= "{% static 'css/style.css' %}">
+<link href=https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="{% static "images/l1.png" %}"></a>
+             <h1>TGBG ACADEMY</h1>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-close" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="/">HOME</a></li>
+                    <li><a href="/course/">COURSES</a></li>
+                    <li><a href="/faculty/">OUR FACULTY</a></li>
+                    <li><a href="/contact/">CONTACT US</a></li>
+                    <li><a href="/about/">ABOUT</a></li>
+                    <li><a href="/form/">ONLINE FORM</a></li>
+                    <li><a href="/login/">LOGIN</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
 
+<section>
+
+    
 {% block content %}
 
 <div class="login-container">
@@ -140,3 +170,45 @@
 </style>
 
 {% endblock %}
+
+</section>
+
+<!-------- footer ---------->
+
+<section class="footer">
+       
+        <div class="icons">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="https://github.com/shivamsinghshiva/"><i class="fa fa-github"></i></a>
+            <a href=""><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+
+        </div>
+      <a href="https://shivniq-studio.vercel.app/"
+   class="footer-link"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <p>
+        Made <i class="fa fa-heart-o"></i> by Shivniq Studio
+    </p>
+
+</a>
+</section>
+
+
+<!----JavaScript for toggle menu---->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+        navLinks.style.right = "0";
+    }
+
+    function hideMenu() {
+        navLinks.style.right = "-200px";
+    }
+</script>
+
+</body>
+</html>
